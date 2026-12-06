@@ -25,7 +25,7 @@ We pierced bottle caps in the center and calibrated the positions of the mirror 
 <img width="920" height="607" alt="image" src="https://github.com/user-attachments/assets/95e2918b-1592-4aa2-adc2-00369b4a5e12" />
 
 The transistor is used as a switch: in which the Buzzer, LED bulb, and LDR are connected in series to the Collector Terminal. Meanwhile the Base Terminal and the LDR are connected in parallel to each other, setting up a current divider circuit between them. 
-While the switch is closed and the laser is not obstructed, photons -from the laser- incident on the LDR cause the electrons in the Silicon atoms to jump from the valance band to the conduction band. This increases the number density, n, of charge carriers which leads to a decrease in the LDR’s Resistance, R, with reference to the transport equation (I = nAeV) and ohm’s law (R = V / R). 
+While the switch is closed and the laser is not obstructed, photons -from the laser- incident on the LDR cause the electrons in the Silicon atoms to jump from the valence band to the conduction band. This increases the number density, n, of charge carriers which leads to a decrease in the LDR’s Resistance, R, with reference to the transport equation (I = nAeV) and ohm’s law (R = V / I). 
 When the laser is blocked by a hand(trespasser), the LDR’s Resistance will increase due to the decrease in light intensity. The increase in Resistance will lead to less current flowing through the LDR and a greater current moving through the Base Terminal of the transistor. The increased current flowing through the Base Terminal allows more current to flow through Buzzer and LED bulb to the Collector Terminal. As a result, the light and sound from the LED and Buzzer will alert the homeowner.
 
 
